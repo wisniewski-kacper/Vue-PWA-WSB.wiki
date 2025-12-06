@@ -6,7 +6,7 @@
 | Integracja z Open Library API | Kacper Wiśniewski 
 | Wyszukiwarka i Grid | Wiktor Urbanowicz
 | Filtrowanie i Sortowanie | Kacper Wiśniewski
-| System Ulubionych (LocalStorage) | Wiktor Urbanowicz
+| System Ulubionych | Wiktor Urbanowicz
 | Dark Mode i UI | Wiktor Urbanowicz
 | Routing i Architektura | Kacper Wiśniewski
 | Podstrona Reading List | Kacper Wiśniewski
